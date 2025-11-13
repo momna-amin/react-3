@@ -1,0 +1,182 @@
+/* Background & Layout */
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  height: 100%;
+}
+
+.main-container {
+  background: linear-gradient(135deg, #00416a, #e4e5e6);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Gradient Animation */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Glassmorphic Login Card */
+.login-card {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  padding: 50px 40px;
+  width: 400px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  animation: fadeIn 0.7s ease-in-out;
+  text-align: center;
+}
+
+/* Branding Section */
+.brand-header {
+  margin-bottom: 30px;
+}
+.brand-logo {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+.brand-title {
+  margin-top: 15px;
+  font-size: 26px;
+  font-weight: 700;
+}
+.brand-subtitle {
+  font-size: 14px;
+  color: #dcdcdc;
+}
+
+/* Form Styling */
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #f1f1f1;
+}
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 6px;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+input::placeholder {
+  color: #d0d0d0;
+}
+input:focus {
+  background: rgba(255, 255, 255, 0.2);
+  outline: none;
+  border: 1px solid #00bfff;
+}
+
+/* Buttons */
+.login-btn,
+.logout-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #0077b6, #00b4d8);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.login-btn:hover,
+.logout-btn:hover {
+  background: linear-gradient(90deg, #0096c7, #48cae4);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 150, 200, 0.4);
+}
+
+/* Messages */
+.success-msg {
+  color: #a8ffaf;
+  margin-top: 10px;
+  font-size: 14px;
+}
+.error-msg {
+  color: #ff7b7b;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Footer Links */
+.footer-links {
+  margin-top: 20px;
+  font-size: 13px;
+}
+.footer-links a {
+  color: #bde0fe;
+  text-decoration: none;
+}
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Welcome Screen */
+.welcome-screen {
+  text-align: center;
+}
+.welcome-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 60px 50px;
+  color: white;
+  width: 400px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.8s ease;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .login-card,
+  .welcome-card {
+    width: 90%;
+    padding: 35px 25px;
+  }
+  .brand-title {
+    font-size: 22px;
+  }
+  input,
+  .login-btn {
+    font-size: 14px;
+  }
+}
